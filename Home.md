@@ -2,4 +2,4 @@
 
 Mods List:
 
-SuperStrongStruts
+[SuperStrongStruts](https://github.com/SquaredRoot/MyKSPMods/wiki/SuperStrongStruts-Part-List)
